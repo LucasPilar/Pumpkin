@@ -1,0 +1,44 @@
+/* Estilos padrão (tema claro) */
+body {
+    font-family: "Space Grotesk", sans-serif;
+  background-color: #233d4d;
+  color: #fe7f2d;
+  transition: background-color 0.5s, color 0.5s; /* Transição suave */
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  flex-direction: column;
+}
+
+h1 {
+  color: #fe7f2d;
+}
+
+button {
+  background-color: #fe7f2d;
+  color: #233d4d;
+  border: 1px solid #233d4d;
+  padding: 8px 16px;
+  cursor: pointer;
+}
+
+/* Estilos para o tema escuro */
+body.dark-mode {
+  background-color: #fe7f2d;
+  color: #233d4d;
+}
+
+body.dark-mode h1 {
+  color: #233d4d;
+}
+
+body.dark-mode button {
+  background-color: #233d4d;
+  color: #fe7f2d;
+  border: 1px solid #555;
+}
